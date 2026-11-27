@@ -1,0 +1,31 @@
+Algoritmo "Decimal_Para_Binario"
+// Disciplina: Matemática Discreta
+// Descrição: Converte um número decimal inteiro para binário
+
+Var
+   decimal, i, indice: inteiro
+   binario: vetor[1..32] de inteiro
+
+Inicio
+   escreval("=== Conversor Decimal -> Binário ===")
+   escreva("Digite um número inteiro positivo: ")
+   leia(decimal)
+   
+   se (decimal = 0) entao
+      escreval("Binário: 0")
+   senao
+      indice <- 0
+      enquanto (decimal > 0) faca
+         indice <- indice + 1
+         binario[indice] <- decimal MOD 2
+         decimal <- decimal DIV 2 // Divisão inteira
+      fimenquanto
+      
+      escreva("Binário: ")
+      // Exibe os restos de trás para frente
+      para i de indice ate 1 passo -1 faca
+         escreva(binario[i])
+      fimpara
+      escreval("")
+   fimse
+Fimalgoritmo
