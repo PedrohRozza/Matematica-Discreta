@@ -1,0 +1,41 @@
+Algoritmo "Diferenca_Conjuntos"
+// Disciplina: Matemática Discreta
+// Descrição: Exibe os elementos exclusivos do Conjunto A (A - B)
+
+Var
+   vetorA, vetorB: vetor[1..5] de inteiro
+   i, j: inteiro
+   existeEmB: logico
+
+Inicio
+   escreval("=== Diferença de Conjuntos (A - B) ===")
+   
+   escreval("Preencha o Conjunto A (5 elementos):")
+   para i de 1 ate 5 faca
+      escreva("A[", i, "]: ")
+      leia(vetorA[i])
+   fimpara
+   
+   escreval("Preencha o Conjunto B (5 elementos):")
+   para i de 1 ate 5 faca
+      escreva("B[", i, "]: ")
+      leia(vetorB[i])
+   fimpara
+   
+   escreval("--------------------------------------")
+   escreval("Elementos de A - B:")
+   
+   para i de 1 ate 5 faca
+      existeEmB <- falso
+      para j de 1 ate 5 faca
+         se (vetorA[i] = vetorB[j]) entao
+            existeEmB <- verdadeiro
+         fimse
+      fimpara
+      
+      // Se o elemento de A não foi encontrado em B, exibe
+      se (existeEmB = falso) entao
+         escreval("-> ", vetorA[i])
+      fimse
+   fimpara
+Fimalgoritmo
