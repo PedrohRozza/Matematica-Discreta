@@ -1,0 +1,20 @@
+Algoritmo "Implicacao_Logica"
+// Disciplina: Matemática Discreta
+// Descrição: Avalia a operação condicional (Se P então Q)
+
+Var
+   P, Q, implicacao: logico
+
+Inicio
+   escreval("=== Verificador de Implicação Lógica (P -> Q) ===")
+   escreva("Digite o valor de P (VERDADEIRO ou FALSO): ")
+   leia(P)
+   escreva("Digite o valor de Q (VERDADEIRO ou FALSO): ")
+   leia(Q)
+   
+   // Equivalência lógica: (P -> Q) é igual a (NÃO P OU Q)
+   implicacao <- (NAO P) OU Q
+   
+   escreval("-------------------------------------------------")
+   escreval("Resultado de (P -> Q): ", implicacao)
+Fimalgoritmo
