@@ -1,0 +1,26 @@
+Algoritmo "Progressao_Aritmetica"
+// Disciplina: Matemática Discreta
+// Descrição: Gera os N termos de uma Progressão Aritmética
+
+Var
+   a1, razao, termoAtual: real
+   qtdTermos, i: inteiro
+
+Inicio
+   escreval("=== Gerador de Progressão Aritmética (PA) ===")
+   escreva("Digite o primeiro termo (a1): ")
+   leia(a1)
+   escreva("Digite a razão (r): ")
+   leia(razao)
+   escreva("Quantos termos deseja exibir? ")
+   leia(qtdTermos)
+   
+   escreval("---------------------------------------------")
+   termoAtual <- a1
+   
+   para i de 1 ate qtdTermos faca
+      escreva(termoAtual, " ")
+      termoAtual <- termoAtual + razao
+   fimpara
+   escreval("")
+Fimalgoritmo
